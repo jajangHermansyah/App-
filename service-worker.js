@@ -1,4 +1,4 @@
-const CACHE_NAME = "App+-v12.1";
+const CACHE_NAME = "App+-v12.2";
 
 const urlsToCache = [
   "./",
